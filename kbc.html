@@ -104,6 +104,11 @@
   .secthead .d{font-weight:400;text-transform:none;letter-spacing:0;color:var(--muted);font-size:12px}
   .callbox.s2s{border-color:#d8ccff;background:#f5f1ff}
   .callbox.s2s:hover{border-color:var(--brand)}
+
+  .benefits{display:flex;flex-wrap:wrap;gap:10px;margin:2px 4px 18px}
+  .benefit{flex:1 1 185px;min-width:168px;background:#f5f1ff;border:1px solid #e2d8fb;border-radius:12px;padding:11px 13px}
+  .benefit .bt{font-size:12.5px;font-weight:800;color:var(--brand-navy);display:flex;align-items:center;gap:7px}
+  .benefit .bd{font-size:11.5px;color:var(--muted);line-height:1.42;margin-top:4px}
 </style>
 </head>
 <body>
@@ -154,6 +159,16 @@
     </div>
 
     <div class="secthead"><span class="tag new">Ada Speech · NEW</span> Speech-to-Speech <span class="d">— one model hears and speaks; no transcribe-then-synthesise step</span></div>
+
+    <div class="benefits">
+      <div class="benefit"><div class="bt">⚡ Lower latency</div><div class="bd">No speech-to-text → model → text-to-speech hop — it hears and replies in one step, so answers come faster and feel live.</div></div>
+      <div class="benefit"><div class="bt">🗣️ Natural human voice</div><div class="bd">Real intonation, emphasis and warmth — it sounds like a person, not a sentence being read out.</div></div>
+      <div class="benefit"><div class="bt">✋ Handles interruptions</div><div class="bd">Callers can talk over it (barge-in); it stops, listens and adjusts mid-sentence instead of plowing on.</div></div>
+      <div class="benefit"><div class="bt">🌍 Switches language mid-call</div><div class="bd">If the caller changes language halfway — e.g. Nederlands to Français — it follows instantly, no restart or menu.</div></div>
+      <div class="benefit"><div class="bt">🎧 Tone & emotion aware</div><div class="bd">Picks up stress, urgency or hesitation in the caller's voice and responds with the right empathy and pace.</div></div>
+      <div class="benefit"><div class="bt">🔁 Same playbooks & actions</div><div class="bd">Identical knowledge, playbooks and secure actions as every other channel — only the voice layer changed.</div></div>
+    </div>
+
     <div class="groups">
       <div class="group">
         <div class="ghead"><span class="gi">🔒</span> Lost card</div>
